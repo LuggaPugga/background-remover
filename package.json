@@ -15,7 +15,7 @@
   "dependencies": {
     "@faststats/web": "0.13.2",
     "@huggingface/transformers": "^4.3.1",
-    "@kobalte/core": "^0.13.14",
+    "@kobalte/core": "^2.0.0",
     "@solid-primitives/media": "^2.3.6",
     "@solid-primitives/storage": "^4.4.0",
     "class-variance-authority": "^0.7.1",
